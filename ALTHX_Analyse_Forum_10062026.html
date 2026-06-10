@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>THX Pharma (ALTHX) — Analyse — 10/06/2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#04060f;--surface:#06080f;--sur2:#0a0d1c;--border:#111428;--head:#f0eeff;--text:#a8a8c8;--muted:#5a5a80;--acc:#c084fc;--acc2:#d8b4fe;--green:#10b981;--orange:#fb923c;--red:#f43f5e;--yellow:#fbbf24;--violet:#a78bfa;--blue:#38bdf8;}
+html{overflow-x:hidden;scroll-behavior:smooth;}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+body{background:var(--bg);color:var(--text);font-family:'Inter',sans-serif;font-size:15px;line-height:1.65;overflow-x:hidden;}
+.wrap{max-width:900px;margin:0 auto;padding:0 20px 60px;}
+.hero{position:relative;padding:32px 0 8px;margin-bottom:22px;overflow:hidden;}
+.hero::before{content:'';position:absolute;top:0;left:-20px;right:-20px;bottom:0;background:radial-gradient(ellipse 75% 55% at 90% 15%,rgba(192,132,252,.13) 0%,transparent 60%),radial-gradient(ellipse 50% 40% at 5% 85%,rgba(192,132,252,.07) 0%,transparent 55%);pointer-events:none;z-index:0;}
+.hero>*{position:relative;z-index:1;}
+.hpill{display:inline-block;background:rgba(192,132,252,.12);border:1px solid rgba(192,132,252,.30);color:var(--acc2);font-size:11px;font-weight:600;letter-spacing:.07em;text-transform:uppercase;padding:5px 14px;border-radius:20px;margin-bottom:16px;overflow-wrap:break-word;}
+.htitle{font-size:clamp(40px,7vw,66px);font-weight:900;line-height:1;margin-bottom:10px;letter-spacing:-0.03em;color:var(--head);}
+.htitle .acc{color:var(--acc);}
+.hmeta-line{font-size:13.5px;color:var(--muted);margin-bottom:14px;font-weight:500;}
+.hdesc{font-size:14px;color:var(--text);font-style:italic;line-height:1.7;margin-bottom:22px;opacity:.9;}
+.hprice-row{display:flex;align-items:center;gap:14px;margin-bottom:8px;flex-wrap:wrap;}
+.hprice{font-family:'JetBrains Mono',monospace;font-size:clamp(50px,8vw,76px);font-weight:700;color:var(--head);letter-spacing:-0.02em;line-height:1;}
+.hvar{font-family:'JetBrains Mono',monospace;font-size:17px;font-weight:700;padding:4px 12px;border-radius:6px;}
+.hvar.neg{background:rgba(244,63,94,.18);color:var(--red);}
+.hvar.pos{background:rgba(16,185,129,.18);color:var(--green);}
+.hexch{font-size:13.5px;color:var(--muted);margin-bottom:16px;font-weight:500;}
+.hexch strong{color:var(--text);}
+.hdata{border-top:1px solid var(--border);padding-top:14px;display:flex;flex-direction:column;gap:6px;}
+.hdata div{font-size:13px;color:var(--muted);overflow-wrap:break-word;word-break:break-word;}
+.hdata div strong{color:var(--text);}
+.hdata .acc{color:var(--acc2);font-family:'JetBrains Mono',monospace;font-weight:600;}
+.hdata .grn{color:var(--green);font-weight:600;}
+.hdata .red{color:var(--red);font-weight:600;}
+.al{border-radius:10px;padding:13px 16px;margin-bottom:9px;font-size:13.5px;display:flex;gap:10px;align-items:flex-start;border:1px solid transparent;overflow-wrap:break-word;word-break:break-word;}
+.al strong{color:var(--head);}
+.ico{font-size:16px;flex-shrink:0;margin-top:1px;}
+.ag{background:rgba(16,185,129,.10);border-color:rgba(16,185,129,.22);}
+.aw{background:rgba(251,191,36,.09);border-color:rgba(251,191,36,.22);}
+.ab{background:rgba(192,132,252,.10);border-color:rgba(192,132,252,.22);}
+.ar{background:rgba(244,63,94,.10);border-color:rgba(244,63,94,.22);}
+.av{background:rgba(167,139,250,.09);border-color:rgba(167,139,250,.22);}
+.sec{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:24px 24px 20px;margin-bottom:18px;}
+.stitle{font-size:15px;font-weight:700;color:var(--head);margin-bottom:14px;display:flex;align-items:center;gap:8px;}
+.stitle::after{content:'';flex:1;height:1px;background:linear-gradient(to right,var(--border),transparent);margin-left:8px;}
+.tbl{width:100%;border-collapse:collapse;font-size:13px;table-layout:fixed;}
+.tbl th{background:var(--sur2);color:var(--acc2);padding:9px 11px;text-align:left;font-size:11px;letter-spacing:.07em;text-transform:uppercase;font-weight:600;}
+.tbl td{padding:10px 11px;border-bottom:1px solid var(--border);vertical-align:top;overflow-wrap:break-word;word-break:break-word;}
+.tbl tr:last-child td{border-bottom:none;}
+.tbl tr:nth-child(even) td{background:rgba(20,14,3,.5);}
+.tbl tr.hi td{background:rgba(16,185,129,.07);}
+.tbl tr.wa td{background:rgba(192,132,252,.06);}
+.acct{color:var(--acc2);font-weight:600;}
+.kg{display:grid;grid-template-columns:repeat(auto-fill,minmax(148px,1fr));gap:10px;}
+.kpi{background:var(--sur2);border:1px solid var(--border);border-radius:9px;padding:12px 14px;min-width:0;}
+.kl{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.07em;margin-bottom:4px;}
+.kv{font-family:'JetBrains Mono',monospace;font-size:18px;font-weight:700;color:var(--head);line-height:1;}
+.kd{font-size:12px;margin-top:4px;}
+.kd.pos{color:var(--green);}.kd.neg{color:var(--red);}.kd.neu{color:var(--muted);}
+.ks{font-size:11px;color:var(--muted);margin-top:2px;}
+.ftitle{font-size:13px;font-weight:700;color:var(--acc2);margin-bottom:10px;padding:7px 12px;background:rgba(192,132,252,.07);border-left:3px solid var(--acc);border-radius:0 6px 6px 0;}
+.ftitle2{font-size:13px;font-weight:700;color:var(--violet);margin-bottom:10px;padding:7px 12px;background:rgba(167,139,250,.07);border-left:3px solid var(--violet);border-radius:0 6px 6px 0;}
+.frow{display:grid;grid-template-columns:68px 90px 1fr 80px;align-items:center;gap:7px;margin-bottom:5px;font-size:12.5px;}
+.fp{color:var(--muted);font-weight:600;font-size:11px;text-align:right;}
+.fpr{font-family:'JetBrains Mono',monospace;color:var(--head);font-size:13px;}
+.fbw{background:var(--sur2);border-radius:4px;height:6px;overflow:hidden;}
+.fb{height:100%;border-radius:4px;}
+.f100{background:var(--green);}.f61{background:var(--acc);}.f50{background:#c4b5fd;}
+.f38{background:var(--muted);}.f23{background:#201000;}.f0{background:var(--red);}
+.fs61{background:var(--violet);}.fs50{background:#c4b5fd;}.fs38{background:#7c3aed;}.fs23{background:#2e1065;}
+.fl{font-size:11px;color:var(--muted);}
+.fcur{display:grid;grid-template-columns:68px 90px 1fr 80px;align-items:center;gap:7px;margin:7px 0;background:rgba(192,132,252,.10);border:1px solid rgba(192,132,252,.40);border-radius:7px;padding:7px 5px;}
+.fcur .fp{color:var(--acc);font-weight:700;font-size:11px;}
+.fcur .fpr{color:var(--acc);font-size:14px;font-weight:700;}
+.delta-dn{display:inline-block;background:rgba(244,63,94,.13);color:var(--red);font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;margin-left:4px;}
+.delta-up{display:inline-block;background:rgba(16,185,129,.13);color:var(--green);font-size:11px;font-weight:700;padding:1px 6px;border-radius:3px;margin-left:4px;}
+.tl{position:relative;padding-left:22px;overflow:hidden;}
+.tl::before{content:'';position:absolute;left:5px;top:6px;bottom:6px;width:2px;background:linear-gradient(to bottom,var(--acc),transparent);}
+.tli{position:relative;padding:0 0 16px 16px;overflow:hidden;}
+.tli::before{content:'';position:absolute;left:-16px;top:6px;width:9px;height:9px;border-radius:50%;background:var(--acc);border:2px solid var(--surface);}
+.tld{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;margin-bottom:4px;}
+.tlc{background:rgba(192,132,252,.18);color:var(--acc2);}
+.tlf{background:rgba(16,185,129,.14);color:var(--green);}
+.tlw{background:rgba(251,191,36,.12);color:var(--yellow);}
+.tln{background:rgba(244,63,94,.12);color:var(--red);}
+.tlo{background:rgba(251,146,60,.12);color:var(--orange);}
+.tlv{background:rgba(167,139,250,.12);color:var(--violet);}
+.tldate{font-size:12px;color:var(--muted);display:block;margin-top:2px;}
+.tldesc{font-size:13px;color:var(--text);margin-top:3px;line-height:1.6;overflow-wrap:break-word;word-break:break-word;}
+.scrow{display:grid;grid-template-columns:155px 1fr auto;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid var(--border);}
+.scrow:last-child{border-bottom:none;}
+.scname{font-size:13px;color:var(--head);font-weight:600;}
+.scbw{background:var(--sur2);border-radius:5px;height:7px;overflow:hidden;}
+.scb{height:100%;border-radius:5px;background:linear-gradient(90deg,var(--acc),var(--acc2));}
+.scval{font-family:'JetBrains Mono',monospace;font-size:14px;font-weight:700;color:var(--acc2);}
+.scsub{font-size:11px;color:var(--muted);margin-top:3px;grid-column:1/-1;overflow-wrap:break-word;word-break:break-word;}
+.conclu{background:linear-gradient(135deg,rgba(192,132,252,.05),rgba(192,132,252,.01));border:1px solid rgba(192,132,252,.20);border-radius:14px;padding:24px;overflow:hidden;}
+.conclu h2{font-size:15px;font-weight:700;color:var(--head);margin-bottom:12px;}
+.pcgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0;}
+.pros,.cons{background:var(--sur2);border-radius:9px;padding:14px;}
+.pros h4{color:var(--green);font-size:13px;margin-bottom:8px;}
+.cons h4{color:var(--red);font-size:13px;margin-bottom:8px;}
+.pros ul,.cons ul{list-style:none;font-size:12.5px;}
+.pros li,.cons li{padding:3px 0;display:flex;gap:7px;overflow-wrap:break-word;word-break:break-word;}
+.pros li::before{content:'✓';color:var(--green);flex-shrink:0;}
+.cons li::before{content:'✗';color:var(--red);flex-shrink:0;}
+.lgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:14px;}
+.lcard{background:var(--sur2);border-radius:9px;padding:12px 14px;border:1px solid var(--border);text-align:center;}
+.llab{font-size:11px;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);margin-bottom:5px;}
+.lval{font-family:'JetBrains Mono',monospace;font-size:16px;font-weight:700;}
+.ls .lval{color:var(--green);}.lr .lval{color:var(--red);}
+.hbox{background:rgba(192,132,252,.07);border:1px solid rgba(192,132,252,.17);border-radius:9px;padding:13px 15px;margin-top:11px;font-size:13px;overflow:hidden;overflow-wrap:break-word;word-break:break-word;}
+.hbt{font-size:12px;font-weight:600;color:var(--acc2);text-transform:uppercase;letter-spacing:.07em;margin-bottom:7px;}
+.pill{display:inline-block;font-size:11px;font-weight:600;padding:2px 8px;border-radius:4px;}
+.pg{background:rgba(16,185,129,.14);color:var(--green);}
+.pr{background:rgba(244,63,94,.12);color:var(--red);}
+.py{background:rgba(251,191,36,.12);color:var(--yellow);}
+.pa{background:rgba(192,132,252,.14);color:var(--acc2);}
+.pv{background:rgba(167,139,250,.13);color:var(--violet);}
+footer{background:var(--surface);border:1px solid var(--border);border-radius:11px;padding:18px 20px;font-size:12px;color:var(--muted);line-height:1.6;margin-top:20px;overflow:hidden;overflow-wrap:break-word;word-break:break-word;}
+footer strong{color:var(--text);}
+@media(max-width:600px){.htitle{font-size:clamp(34px,9vw,46px);}.hprice{font-size:clamp(44px,12vw,58px);}.pcgrid{grid-template-columns:1fr;}.lgrid{grid-template-columns:1fr 1fr;}.scrow{grid-template-columns:1fr auto;}.frow,.fcur{grid-template-columns:58px 80px 1fr 70px;}}
+@keyframes fi{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
+.hero,.al,.sec,.conclu{animation:fi .4s ease both;}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- HERO V7 -->
+<div class="hero">
+  <div class="hpill">🧠 NEURO RARE · BATTEN CLN3 · PHASE 3 IMMINENTE · BIOCODEX 173M€ · BDSRA CHICAGO 10-12 JUILLET · PRV ELIGIBLE · RSI 51,93 · MACD -0,011 · PULLBACK -14% DEPUIS 25/05</div>
+  <h1 class="htitle"><span class="acc">THX</span> Pharma</h1>
+  <p class="hmeta-line">Analyse CT/MT/LT — 10/06/2026 · 10h30 · PRT 1S Différé 15 min · RSI 51,93 (neutre) · MACD -0,011 (~0) · Mise à jour vs 25/05/2026</p>
+  <p class="hdesc">Société biopharmaceutique spécialisée dans les maladies neurologiques rares. Deux programmes principaux : <strong>Batten-1</strong> (miglustat oral, CLN3 juvénile — accord licence mondial Biocodex, Phase 3 en 2026) + <strong>TX01</strong> (Gaucher + Niemann-Pick C, licences Exeltis + Biocodex). Plateforme oligonucléotides antisens. Euronext Growth Paris · ISIN FR0013286259 · CEO Mathieu Charvériat · Lyon.</p>
+  <div class="hprice-row">
+    <span class="hprice">3,105 €</span>
+    <span class="hvar neg">▼ -1,90%</span>
+  </div>
+  <div class="hexch"><strong>ALTHX</strong> &nbsp;·&nbsp; Euronext Growth Paris &nbsp;·&nbsp; ~14,4 M actions &nbsp;·&nbsp; Cap ~<strong>44,7 M€</strong></div>
+  <div class="hdata">
+    <div>📅 <strong>10 juin 2026 — 10h30</strong> · PRT 1S (diff. 15 min, tick 10:14:13) | RSI(14) : <span style="color:var(--yellow)">51,93</span> · MACD Zéro Lag : <span style="color:var(--yellow)">-0,011 (~0)</span></div>
+    <div>🔗 ISIN FR0013286259 · CEO <strong>Mathieu Charvériat</strong> · Lyon (69008) · Euronext Growth · ALTHX</div>
+    <div>📈 Fib LT : cours à 58,4% — <strong>en dessous</strong> du golden ratio 61,8% (3,27€) ↓ · Fib CT : entre 38,2% (2,818€) et 50% (3,226€)</div>
+    <div>💊 Communiqué 9/06 8h : <span class="grn">Phase 3 "lancement imminent" · BDSRA Chicago 10-12 juillet · Biocodex 173M€ confirmé</span></div>
+    <div>🎯 Consensus analystes : <span class="acc">~8,80€</span> (+183% upside) · Cible cup-and-handle : 5,85€</div>
+    <div>⭐ Conviction : <span class="acc">7,0/10</span> · CT 🟡 NEUTRE · MT 🟢 HAUSSIER · LT 🟢 HAUSSIER</div>
+  </div>
+  <p style="font-size:11px;color:var(--muted);margin-top:14px;opacity:.6">⚠️ NPC — Analyse non professionnelle — Aucun conseil en investissement.</p>
+</div>
+
+<!-- DELTA DEPUIS 25/05 -->
+<div style="background:rgba(192,132,252,.08);border:1px solid rgba(192,132,252,.22);border-radius:12px;padding:16px 18px;margin-bottom:14px;">
+  <div style="font-size:12px;font-weight:700;color:var(--acc2);text-transform:uppercase;letter-spacing:.07em;margin-bottom:12px;">📊 Delta depuis l'analyse du 25/05/2026</div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px;font-size:13px;">
+    <div style="background:var(--sur2);border-radius:8px;padding:10px 12px"><div style="color:var(--muted);font-size:11px;margin-bottom:4px">Cours</div><div style="font-family:'JetBrains Mono',monospace">3,620€ → <span style="color:var(--red)">3,105€</span><span class="delta-dn">-14%</span></div></div>
+    <div style="background:var(--sur2);border-radius:8px;padding:10px 12px"><div style="color:var(--muted);font-size:11px;margin-bottom:4px">RSI</div><div style="font-family:'JetBrains Mono',monospace">61,97 → <span style="color:var(--yellow)">51,93</span><span class="delta-dn">-10 pts</span></div></div>
+    <div style="background:var(--sur2);border-radius:8px;padding:10px 12px"><div style="color:var(--muted);font-size:11px;margin-bottom:4px">MACD</div><div style="font-family:'JetBrains Mono',monospace">+0,063 → <span style="color:var(--yellow)">-0,011</span><span class="delta-dn">négatif</span></div></div>
+    <div style="background:var(--sur2);border-radius:8px;padding:10px 12px"><div style="color:var(--muted);font-size:11px;margin-bottom:4px">Fibo LT 61,8%</div><div style="font-family:'JetBrains Mono',monospace;font-size:12px"><span style="color:var(--green)">AU-DESSUS</span> → <span style="color:var(--red)">EN DESSOUS</span></div></div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px;font-size:13px;margin-top:10px;">
+    <div style="background:var(--sur2);border-radius:8px;padding:10px 12px"><div style="color:var(--muted);font-size:11px;margin-bottom:4px">Phase 3</div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--green)">IMMINENTE ↑ conf.</div></div>
+    <div style="background:var(--sur2);border-radius:8px;padding:10px 12px"><div style="color:var(--muted);font-size:11px;margin-bottom:4px">Biocodex</div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--green)">173M€ confirmé</div></div>
+    <div style="background:var(--sur2);border-radius:8px;padding:10px 12px"><div style="color:var(--muted);font-size:11px;margin-bottom:4px">BDSRA Chicago</div><div style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--green)">10-12 juillet !</div></div>
+    <div style="background:var(--sur2);border-radius:8px;padding:10px 12px"><div style="color:var(--muted);font-size:11px;margin-bottom:4px">Score</div><div style="font-family:'JetBrains Mono',monospace;font-size:12px">7,2 → <span style="color:var(--yellow)">7,0</span></div></div>
+  </div>
+  <p style="font-size:12px;color:var(--muted);margin-top:10px;">La baisse de score (7,2→7,0) est uniquement technique : RSI descendu, MACD légèrement négatif, cours sous LT 61,8%. Les fondamentaux se sont améliorés (Phase 3 imminente confirmée, BDSRA en 1 mois).</p>
+</div>
+
+<!-- ALERTES -->
+<div class="al ag">
+  <span class="ico">🎯</span>
+  <div><strong>Phase 3 Batten-1 — Lancement imminent en 2026 (CONFIRMÉ CE MATIN) :</strong> Mathieu Charvériat, PDG de THX Pharma (communiqué 9/06/2026 8h) : <em>"lancement imminent de notre étude pivot de phase 3"</em>. L'étude pivot internationale de Phase 3 est prévue pour démarrer <strong>"plus tard dans l'année"</strong> (H2 2026). Intégralement financée par Biocodex dans le cadre de l'accord de licence mondial annoncé en février 2026 (173M€ + royalties). Aucune dilution supplémentaire pour THX Pharma.</div>
+</div>
+<div class="al ag">
+  <span class="ico">🏙️</span>
+  <div><strong>BDSRA Annual Family Conference 2026 — 10-12 juillet à Chicago (1 mois !) :</strong> THX Pharma, Biocodex et la BBDF (Beyond Batten Disease Foundation) seront <strong>conjointement Sponsors Platinum</strong> de la plus grande conférence mondiale sur la maladie de Batten (Westin Chicago Lombard, Illinois). <strong>Une présentation conjointe sur Batten-1 et le démarrage de la Phase 3 y sera faite.</strong> C'est le prochain catalyseur public concret — dans 31 jours. À surveiller.</div>
+</div>
+<div class="al ab">
+  <span class="ico">💰</span>
+  <div><strong>Accord Biocodex 173M€ — Phase 3 intégralement financée :</strong> L'accord de licence mondial signé en février 2026 avec Biocodex couvre 100% des coûts de développement et de commercialisation de Batten-1. Acompte initial (12M€ payé), jalons de développement + royalties sur ventes. Pour THX Pharma : <strong>zéro dilution, zero burn rate sur la Phase 3</strong>. Nicolas Coudurier (DG Biocodex) réaffirme ce matin l'engagement "avec la rigueur scientifique et l'ambition opérationnelle que méritent les familles".</div>
+</div>
+<div class="al ab">
+  <span class="ico">🧪</span>
+  <div><strong>Données Phase 1/2 Batten-1-01 (18 mois, 6 patients) — Résultats positifs :</strong> Profil de tolérance et pharmacocinétique favorables. <strong>Ralentissement de la progression motrice</strong> (score UBDRS Physical Assessment). <strong>Diminution des NfL</strong> (neurofilaments chaîne légère = biomarqueur neurodégénérescence reconnu). Ces résultats ont été confortés en 2025 par des <strong>données en vie réelle</strong> suggérant un bénéfice sur l'acuité visuelle des patients CLN3.</div>
+</div>
+<div class="al aw">
+  <span class="ico">⚠️</span>
+  <div><strong>Technique — Pullback -14% depuis le 25/05 — Cours sous LT Fibo 61,8% (3,27€) :</strong> Le cours (3,105€) est retombé sous le golden ratio long terme (3,27€). RSI 51,93 (neutre), MACD -0,011 (quasi-nul). Ce pullback est technique — pas de détérioration fondamentale. Le niveau 3,27€ (Fibo LT 61,8%) est désormais une résistance à reprendre. La zone 3,10-3,23€ (entre Fibo CT 38,2% et CT 50%) est la zone d'équilibre actuelle.</div>
+</div>
+
+<!-- KPIs -->
+<div class="sec">
+  <h2 class="stitle"><span>📊</span> KPIs clés — 10/06/2026 10h30</h2>
+  <div class="kg">
+    <div class="kpi"><div class="kl">Cours</div><div class="kv">3,105€</div><div class="kd neg">▼ -1,90%</div><div class="ks">PRT 10:14</div></div>
+    <div class="kpi"><div class="kl">RSI (14)</div><div class="kv" style="color:var(--yellow)">51,93</div><div class="kd pos">Au-dessus 50</div><div class="ks">Légèrement bullish</div></div>
+    <div class="kpi"><div class="kl">MACD Zéro Lag</div><div class="kv" style="font-size:14px;color:var(--yellow)">-0,011</div><div class="kd neu">Quasi-nul</div><div class="ks">Bascule imminente</div></div>
+    <div class="kpi"><div class="kl">Cap. boursière</div><div class="kv" style="font-size:15px">~44,7 M€</div><div class="kd neg">vs 173M€ deal</div><div class="ks">Deal > 3x la cap !</div></div>
+    <div class="kpi"><div class="kl">Biocodex deal</div><div class="kv" style="font-size:15px;color:var(--green)">173 M€</div><div class="kd pos">100% Phase 3</div><div class="ks">+ royalties</div></div>
+    <div class="kpi"><div class="kl">Tréso/action</div><div class="kv" style="font-size:15px">~1,54€</div><div class="kd pos">~50% du cours</div><div class="ks">Post-AK + AGA 2026</div></div>
+    <div class="kpi"><div class="kl">Fib LT position</div><div class="kv" style="font-size:14px;color:var(--yellow)">58,4%</div><div class="kd neg">Sous 61,8% (3,27€)</div><div class="ks">Golden ratio = resist.</div></div>
+    <div class="kpi"><div class="kl">Fib CT position</div><div class="kv" style="font-size:14px;color:var(--yellow)">46,5%</div><div class="kd neg">Sous 50% (3,226€)</div><div class="ks">Entre 38,2-50%</div></div>
+    <div class="kpi"><div class="kl">Phase 3 démarrage</div><div class="kv" style="font-size:13px;color:var(--green)">H2 2026</div><div class="kd pos">"Imminent" PDG</div><div class="ks">BDSRA Chicago 10-12/07</div></div>
+    <div class="kpi"><div class="kl">Objectif cup-H</div><div class="kv" style="font-size:15px;color:var(--orange)">5,85€</div><div class="kd pos">+88% upside</div><div class="ks">Neckline 3,67€</div></div>
+    <div class="kpi"><div class="kl">Cible analystes</div><div class="kv" style="font-size:14px;color:var(--orange)">~8,80€</div><div class="kd pos">+183% upside</div><div class="ks">Révisé post Biocodex</div></div>
+    <div class="kpi"><div class="kl">PRV CLN3</div><div class="kv" style="font-size:14px;color:var(--violet)">Eligible</div><div class="kd pos">Si approbation</div><div class="ks">Horizon ~2029-2030</div></div>
+  </div>
+</div>
+
+<!-- SOCIÉTÉ ET PIPELINE -->
+<div class="sec">
+  <h2 class="stitle"><span>🧠</span> THX Pharma — Pipeline complet</h2>
+  <p style="font-size:13.5px;margin-bottom:14px;color:var(--text);">THX Pharma (Theranexus) est une biotech française spécialisée dans les <strong style="color:var(--acc2)">maladies neurologiques rares pédiatriques</strong>. Son modèle : développer des candidats-médicaments, valider la preuve de concept en phase clinique précoce, puis licencier l'exploitation commerciale à un grand groupe pharma (Biocodex, Exeltis) pour générer des revenus <strong>sans dilution</strong> tout en conservant les milestones et royalties. Ce modèle est particulièrement efficace pour les maladies ultra-rares où les coûts commerciaux seraient prohibitifs seuls.</p>
+  <table class="tbl">
+    <colgroup><col style="width:20%"><col style="width:22%"><col style="width:13%"><col style="width:45%"></colgroup>
+    <thead><tr><th>Programme</th><th>Indication</th><th>Stade</th><th>Partenariat / Jalon</th></tr></thead>
+    <tbody>
+      <tr><td class="acct">Batten-1 (miglustat oral)</td><td>Maladie de Batten CLN3 (juvénile)</td><td><span class="pill pg">Phase 3 — H2 2026</span></td><td><strong>Biocodex — accord mondial 173M€ (fév. 2026)</strong>. Phase 3 100% financée. Démarrage imminent H2 2026. BDSRA Conference 10-12 juillet = point d'avancement. PRV eligible (~2029-2030). CATALYSEUR #1.</td></tr>
+      <tr><td class="acct">TX01 (nouvelle formulation)</td><td>Maladie de Gaucher + Niemann-Pick C</td><td><span class="pill pa">Licencié</span></td><td>Licences Exeltis (Amérique Latine, Europe) et Biocodex (autres régions). Actif secondaire générant milestones et royalties.</td></tr>
+      <tr><td class="acct">Plateforme ASO</td><td>Maladies neurologiques rares</td><td><span class="pill pv">Préclinique</span></td><td>Oligonucléotides antisens (ASO) co-développés avec laboratoires de recherche. Optionnalité pipeline LT. Non valorisée dans le cours.</td></tr>
+    </tbody>
+  </table>
+  <div class="hbox"><div class="hbt">Maladie de Batten CLN3 — Pourquoi c'est un marché à fort potentiel malgré la rareté</div>CLN3 est la forme juvénile des céroïdes-lipofuscinoses neuronales (NCL). Les enfants développent une perte progressive de la vision, épilepsie, déclin moteur, cognitif, puis décès prématuré. <strong>Aucun traitement modificateur approuvé n'existe aujourd'hui</strong> pour CLN3. Ce vide thérapeutique total, combiné au statut de maladie rare pédiatrique, rend Batten-1 eligible au RPD-PRV (Priority Review Voucher) de la FDA — valorisable 100-150M$ non dilutif lors de l'approbation (~2029-2030). Le deal Biocodex 173M€ (soit 3,87× la capitalisation boursière actuelle) reflète cette valorisation LT.</div>
+</div>
+
+<!-- TECHNIQUE -->
+<div class="sec">
+  <h2 class="stitle"><span>📈</span> Analyse technique — 1S (Semaine) · Double Fibonacci</h2>
+  <p style="font-size:12.5px;color:var(--muted);margin-bottom:14px;">Deux tracés actifs simultanément. Le cours (3,105€) est en dessous du golden ratio dans les deux traces — une configuration de consolidation classique entre les phases de hausse.</p>
+
+  <!-- FIBO LT -->
+  <div style="margin-bottom:16px;">
+    <div class="ftitle">📐 Tracé Long terme — 0,26€ (creux absolu) → 5,13€ (ATH LT)</div>
+    <div>
+      <div class="frow"><div class="fp">100%</div><div class="fpr">5,13€</div><div class="fbw"><div class="fb f100" style="width:100%"></div></div><div class="fl">ATH swing LT — objectif Elliott W3 ~13€</div></div>
+      <div class="frow"><div class="fp">61,8%</div><div class="fpr">3,27€</div><div class="fbw"><div class="fb f61" style="width:61.8%"></div></div><div class="fl">⬅ Golden ratio LT — résistance immédiate à reprendre</div></div>
+      <div class="fcur"><div class="fp">▶ ACTUEL</div><div class="fpr">3,105€</div><div class="fbw"><div class="fb" style="width:58.4%;background:linear-gradient(90deg,var(--acc),var(--acc2))"></div></div><div style="font-size:11px;color:var(--acc);font-weight:700">58,4% — sous 61,8%</div></div>
+      <div class="frow"><div class="fp">50%</div><div class="fpr">2,695€</div><div class="fbw"><div class="fb f50" style="width:50%"></div></div><div class="fl">Support intermédiaire LT</div></div>
+      <div class="frow"><div class="fp">38,2%</div><div class="fpr">2,12€</div><div class="fbw"><div class="fb f38" style="width:38.2%"></div></div><div class="fl">Support fort LT — zone verte chart</div></div>
+      <div class="frow"><div class="fp">0%</div><div class="fpr">0,26€</div><div class="fbw"><div class="fb f0" style="width:5%"></div></div><div class="fl">Creux absolu</div></div>
+    </div>
+    <p style="font-size:12px;color:var(--yellow);margin-top:8px;padding:7px 12px;background:rgba(192,132,252,.07);border-radius:6px;">⚠️ Régression vs 25/05 : le cours était AU-DESSUS du Fibo LT 61,8% (3,62>3,27€). Aujourd'hui il est EN DESSOUS (3,10<3,27€). La zone 3,27-3,63€ (entre LT 61,8% et CT 61,8%) est la zone de reconquête technique nécessaire.</p>
+  </div>
+
+  <!-- FIBO CT -->
+  <div style="margin-bottom:14px;">
+    <div class="ftitle2">📐 Tracé Court terme — 1,498€ (creux sept. 2025) → 4,953€ (ATH récent)</div>
+    <div>
+      <div class="frow"><div class="fp" style="color:var(--violet)">100%</div><div class="fpr">4,953€</div><div class="fbw"><div class="fb f100" style="width:100%"></div></div><div class="fl">ATH récent — plus haut de 2026</div></div>
+      <div class="frow"><div class="fp" style="color:var(--violet)">61,8%</div><div class="fpr">3,633€</div><div class="fbw"><div class="fb fs61" style="width:61.8%"></div></div><div class="fl">Neckline zone cup-and-handle (3,67€) — résistance CT clé</div></div>
+      <div class="frow"><div class="fp" style="color:var(--violet)">50%</div><div class="fpr">3,226€</div><div class="fbw"><div class="fb fs50" style="width:50%"></div></div><div class="fl">Résistance CT immédiate — 1ère à franchir</div></div>
+      <div style="display:grid;grid-template-columns:68px 90px 1fr 80px;align-items:center;gap:7px;margin:5px 0;background:rgba(192,132,252,.10);border:1px solid rgba(192,132,252,.35);border-radius:6px;padding:6px 5px;"><div style="color:var(--acc);font-weight:700;font-size:11px;text-align:right">▶ ACTUEL</div><div style="font-family:'JetBrains Mono',monospace;color:var(--acc);font-size:13px;font-weight:700">3,105€</div><div class="fbw"><div style="height:6px;background:linear-gradient(90deg,var(--acc),var(--acc2));border-radius:4px;width:46.5%"></div></div><div style="font-size:11px;color:var(--acc)">46,5% — entre 38,2-50%</div></div>
+      <div class="frow"><div class="fp" style="color:var(--violet)">38,2%</div><div class="fpr">2,818€</div><div class="fbw"><div class="fb fs38" style="width:38.2%"></div></div><div class="fl">Support CT fort — zone d'achat MT</div></div>
+      <div class="frow"><div class="fp" style="color:var(--violet)">0%</div><div class="fpr">1,498€</div><div class="fbw"><div class="fb f0" style="width:5%"></div></div><div class="fl">Base CT — creux septembre 2025</div></div>
+    </div>
+  </div>
+
+  <div class="hbox"><div class="hbt">Lecture combinée — "Tasse avec anse (cup and handle)"</div>
+    La structure cup-and-handle est toujours valide. Fond : 1,49€ · Neckline : ~3,67€ (≈ CT 61,8% = 3,633€) · Objectif : <strong>5,85€</strong> (= neckline + amplitude de la tasse). Le cours actuel (3,105€) est dans la zone "anse" — une consolidation en dessous de la neckline est normale avant la poursuite de la hausse. Les deux Fibonacci confirment cette lecture : LT 58,4% et CT 46,5% = consolidation mid-range, pas dans une zone de panique. <strong>La reprise de la neckline 3,67€ avec volumes = signal de sortie haussier de l'anse.</strong>
+  </div>
+
+  <h3 style="font-size:13px;color:var(--acc2);margin:18px 0 10px;font-weight:600;">Indicateurs</h3>
+  <table class="tbl">
+    <colgroup><col style="width:21%"><col style="width:13%"><col style="width:43%"><col style="width:23%"></colgroup>
+    <thead><tr><th>Indicateur</th><th>Valeur</th><th>Lecture (vs 25/05)</th><th>Signal</th></tr></thead>
+    <tbody>
+      <tr><td><strong>RSI (14)</strong></td><td style="font-family:'JetBrains Mono',monospace;color:var(--yellow)">51,93</td><td>Légèrement au-dessus de 50 = neutre-bullish. Dégradé vs 25/05 (61,97). Non sur-vendu — la marge haussière reste disponible.</td><td><span class="pill py">Neutre+</span></td></tr>
+      <tr><td><strong>MACD Zéro Lag</strong></td><td style="font-family:'JetBrains Mono',monospace;color:var(--yellow)">-0,011</td><td>Quasi-nul. Légèrement négatif vs +0,063 le 25/05. Pas de momentum établi. Une consolidation quelques semaines puis MACD reviendrait positif si le cours tient.</td><td><span class="pill py">Quasi-0</span></td></tr>
+      <tr><td><strong>Position LT 61,8%</strong></td><td style="font-family:'JetBrains Mono',monospace;color:var(--red)">En dessous</td><td>Le 25/05 : cours AU-DESSUS (3,62>3,27€). Aujourd'hui EN DESSOUS (3,10<3,27€). Régression technique. La reconquête de 3,27€ est le 1er signal de reprise.</td><td><span class="pill pr">Dégradé</span></td></tr>
+      <tr><td><strong>Cup and handle</strong></td><td style="font-family:'JetBrains Mono',monospace;color:var(--green)">Valide</td><td>La structure reste intacte. Cours dans la zone "anse" entre Fibo CT 38,2% (2,818€) et CT 50% (3,226€). Objectif 5,85€ maintenu si la neckline 3,67€ est reprise.</td><td><span class="pill pg">Intact</span></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- CHRONOLOGIE -->
+<div class="sec">
+  <h2 class="stitle"><span>🗓️</span> Chronologie et catalyseurs</h2>
+  <div class="tl">
+    <div class="tli"><span class="tld tlf">Phase 1/2 Batten-1-01 — Résultats 18 mois</span><span class="tldate">Publiés 2024-2025</span><p class="tldesc">6 patients, CLN3. Profil de tolérance favorable. Ralentissement progression motrice (UBDRS). Diminution NfL (biomarqueur neurodégénérescence). Données en vie réelle 2025 (avec BBDF) : bénéfice sur acuité visuelle confirmé. Base solide pour la Phase 3.</p></div>
+    <div class="tli"><span class="tld tlf">Accord Biocodex — Licence mondiale 173M€</span><span class="tldate">Février 2026</span><p class="tldesc">Accord de licence mondial sur Batten-1 avec Biocodex (115 pays, 30 ans d'expertise maladies orphelines pédiatriques). Phase 3 intégralement financée. Acompte 12M€ payé. Milestones + royalties sur ventes. Zéro dilution pour THX Pharma.</p></div>
+    <div class="tli"><span class="tld tlf">Communiqué THX+Biocodex+BBDF — Journée Batten</span><span class="tldate">9 juin 2026 — HIER 8h</span><p class="tldesc">Communiqué conjoint : Sponsors Platinum BDSRA Conference 2026. Réaffirmation engagement CLN3. Confirmation démarrage Phase 3 "plus tard dans l'année". CEO : "lancement imminent". Données vie réelle visuelles 2025 confirmées.</p></div>
+    <div class="tli"><span class="tld tlc">⚡ BDSRA Annual Family Conference — Chicago</span><span class="tldate">10-12 juillet 2026 — dans 31 jours</span><p class="tldesc">Westin Chicago Lombard, Illinois. THX Pharma + Biocodex + BBDF présents. <strong>Présentation conjointe sur Batten-1 et le démarrage Phase 3.</strong> C'est le prochain catalyseur public dans 1 mois. Possible annonce de la date de démarrage exacte de la Phase 3.</p></div>
+    <div class="tli"><span class="tld tlc">⚡ Démarrage Phase 3 Batten-1</span><span class="tldate">H2 2026 (imminent)</span><p class="tldesc">Étude clinique pivot internationale. Design validé avec les autorités réglementaires. Financée par Biocodex. Objectif : soutenir les demandes d'AMM dans les principales régions du monde. Résultats Phase 3 attendus ~2028-2029 selon les délais typiques d'une étude pivot.</p></div>
+    <div class="tli"><span class="tld tlv">PRV RPD — Priority Review Voucher CLN3</span><span class="tldate">Horizon ~2029-2030</span><p class="tldesc">Batten CLN3 = maladie rare pédiatrique (RPD). Si approbation FDA, THX Pharma recevra un PRV vendable sur le marché secondaire pour 100-150M$ non dilutif. Actif hors bilan entièrement sous-estimé par le marché.</p></div>
+  </div>
+</div>
+
+<!-- SCORE -->
+<div class="sec">
+  <h2 class="stitle"><span>⭐</span> Score de conviction — Mis à jour 10/06/2026</h2>
+  <div class="scrow"><div><div class="scname">Technique</div><div style="font-size:11px;color:var(--muted)">Pondération 25%</div></div><div><div class="scbw"><div class="scb" style="width:55%"></div></div></div><div class="scval">5,5 / 10</div><div class="scsub">RSI 51,93 (léger+) (+/-) · MACD -0,011 quasi-nul mais négatif (-) · Cours SOUS Fibo LT 61,8% (3,27€) (-) · Cours dans la zone "anse" CT = consolidation (-/+) · Cup-and-handle structure intacte (+) · MMs à surveiller pour confirmation</div></div>
+  <div class="scrow"><div><div class="scname">Fondamentaux</div><div style="font-size:11px;color:var(--muted)">Pondération 25%</div></div><div><div class="scbw"><div class="scb" style="width:80%"></div></div></div><div class="scval">8,0 / 10</div><div class="scsub">Biocodex 173M€ = 3,87× cap (deal exceptionnel) (+) · Phase 3 100% financée sans dilution (+++) · Phase 1/2 18m données positives (+) · Données vie réelle visuelles 2025 (+) · CLN3 = aucun traitement approuvé (+) · PRV RPD eligible (+) · TX01 licencié Exeltis+Biocodex (+) · Plateforme ASO optionnalité (+)</div></div>
+  <div class="scrow"><div><div class="scname">Catalyseurs</div><div style="font-size:11px;color:var(--muted)">Pondération 20%</div></div><div><div class="scbw"><div class="scb" style="width:85%"></div></div></div><div class="scval">8,5 / 10</div><div class="scsub">Phase 3 "lancement imminent" PDG (confirmation H2 2026) (+++) · BDSRA Chicago 10-12 juillet = update Batten-1 en 1 mois (+++) · Biocodex engagement confirmé (+) · PRV CLN3 horizon 2029-2030 (+) · AMM potentielle 2029-2030 (+)</div></div>
+  <div class="scrow"><div><div class="scname">Consensus</div><div style="font-size:11px;color:var(--muted)">Pondération 15%</div></div><div><div class="scbw"><div class="scb" style="width:70%"></div></div></div><div class="scval">7,0 / 10</div><div class="scsub">Cible analystes ~8,80€ (+183%) — fortement révisée à la hausse post-Biocodex (+) · Cible cup-and-handle 5,85€ (+88%) (+) · Couverture small cap limitée (-) · Révisée à la hausse vs 5,80€ au 25/05 (+)</div></div>
+  <div class="scrow"><div><div class="scname">Risques</div><div style="font-size:11px;color:var(--muted)">Pondération 15%</div></div><div><div class="scbw"><div class="scb" style="width:60%"></div></div></div><div class="scval">6,0 / 10</div><div class="scsub">Phase 3 résultats = binaire (+/-) · MAIS financée Biocodex = pas de burn pour THX (+) · CLN3 = population ultra-rare / recrutement complexe (-) · Small cap Euronext Growth — liquidité modérée (-) · Tréso/action ~1,54€ (~50% du cours) (+) · PRV = optionnalité non dilutive (+)</div></div>
+  <div style="margin-top:20px;background:rgba(192,132,252,.08);border:1px solid rgba(192,132,252,.22);border-radius:11px;padding:16px 20px;display:flex;align-items:center;gap:14px;">
+    <span style="font-size:32px">⭐</span>
+    <div>
+      <div style="color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.07em;margin-bottom:3px">Score global pondéré</div>
+      <div style="font-family:'JetBrains Mono',monospace;font-size:30px;font-weight:700;color:var(--orange)">7,0 / 10</div>
+      <div style="font-size:12px;color:var(--muted);margin-top:3px">= (5,5×0,25) + (8,0×0,25) + (8,5×0,20) + (7,0×0,15) + (6,0×0,15) = 1,375 + 2,00 + 1,70 + 1,05 + 0,90</div>
+      <div style="font-size:11.5px;color:var(--yellow);margin-top:4px">↓ -0,2 vs 25/05 (7,2→7,0) — uniquement technique (RSI, MACD, cours sous Fibo LT 61,8%) · Fondamentaux améliorés</div>
+    </div>
+  </div>
+</div>
+
+<!-- CONCLUSION -->
+<div class="conclu">
+  <h2>Conclusion et Avis personnel</h2>
+  <p style="font-size:13.5px;color:var(--text);line-height:1.75;margin-bottom:14px;">THX Pharma reste un des dossiers les plus asymétriques de la cote française. Un deal Biocodex à 173M€ (soit 3,87× la capitalisation actuelle), une Phase 3 intégralement financée sans dilution, une maladie sans traitement (CLN3), des données Phase 1/2 positives et vie réelle confirmées. Le pullback de -14% depuis le 25/05 est purement technique (consolidation de la tasse) — la thèse fondamentale n'a pas bougé d'un iota.</p>
+  <p style="font-size:13.5px;color:var(--text);line-height:1.75;margin-bottom:14px;">Le communiqué d'hier matin confirme que la Phase 3 est <strong>"imminente"</strong> et que la conférence BDSRA à Chicago (10-12 juillet, dans 1 mois) livrera un point d'avancement public. C'est le prochain catalyseur concret sur agenda fixe.</p>
+  <div style="background:rgba(192,132,252,.07);border:1px solid rgba(192,132,252,.17);border-radius:9px;padding:14px 16px;margin-bottom:16px;font-size:13.5px;color:var(--text)"><strong style="color:var(--acc2)">Mon avis franc :</strong> La zone 3,00-3,23€ (entre CT 38,2% et CT 50%) est une <strong>zone d'accumulation MT pour les convaincus</strong>. Le stop mental logique est <strong>2,69€ (Fibo LT 50%)</strong>. Si le cours reprend 3,27€ (Fibo LT 61,8%) avec des volumes, c'est le signal technique de reprise. La BDSRA Conference de juillet est le catalyseur qui peut déclencher ce mouvement.</div>
+  <div class="pcgrid">
+    <div class="pros"><h4>Arguments haussiers</h4><ul><li>Biocodex 173M€ = 3,87× cap (Phase 3 financée)</li><li>Phase 3 "imminente" — CEO 9/06/2026</li><li>BDSRA Chicago 10-12 juillet = catalyseur 1 mois</li><li>CLN3 = aucun traitement approuvé</li><li>Phase 1/2 18m + données vie réelle positives</li><li>PRV RPD eligible ~2029-2030</li><li>Tréso/action ~1,54€ (~50% du cours)</li><li>Cup-and-handle structure intacte</li><li>RSI > 50 — non sur-vendu</li></ul></div>
+    <div class="cons"><h4>Arguments baissiers CT</h4><ul><li>Cours sous Fibo LT 61,8% (3,27€) = régression</li><li>MACD légèrement négatif (-0,011)</li><li>Pullback -14% depuis 25/05</li><li>Phase 3 binaire — pas de données avant 2028</li><li>CLN3 ultra-rare = recrutement complexe</li><li>Small cap Euronext Growth — liquidité faible</li></ul></div>
+  </div>
+  <h3 style="font-size:13px;color:var(--acc2);margin-bottom:12px;font-weight:600;">Niveaux clés</h3>
+  <div class="lgrid">
+    <div class="lcard ls"><div class="llab">Zone accumulation</div><div class="lval">3,00-3,23€</div><div style="font-size:11px;color:var(--muted);margin-top:3px">CT 38,2% à CT 50%</div></div>
+    <div class="lcard ls"><div class="llab">Stop mental</div><div class="lval">2,695€</div><div style="font-size:11px;color:var(--muted);margin-top:3px">Fibo LT 50%</div></div>
+    <div class="lcard ls"><div class="llab">Support CT</div><div class="lval">2,818€</div><div style="font-size:11px;color:var(--muted);margin-top:3px">Fibo CT 38,2%</div></div>
+    <div class="lcard lr"><div class="llab">1ère résistance</div><div class="lval">3,226€</div><div style="font-size:11px;color:var(--muted);margin-top:3px">Fibo CT 50%</div></div>
+    <div class="lcard lr"><div class="llab">Neckline cup-H</div><div class="lval">3,633€</div><div style="font-size:11px;color:var(--muted);margin-top:3px">Fibo CT 61,8%</div></div>
+    <div class="lcard lr"><div class="llab">Objectif cup-H</div><div class="lval">5,85€</div><div style="font-size:11px;color:var(--muted);margin-top:3px">+88% upside</div></div>
+  </div>
+  <div style="margin-top:16px;background:var(--sur2);border-radius:9px;padding:13px 16px;">
+    <h4 style="font-size:13px;color:var(--orange);margin-bottom:8px;font-weight:600;">Catalyseurs datés</h4>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:13px;">
+      <div>📌 <strong>10-12 juillet 2026</strong> — BDSRA Chicago (update Phase 3)</div>
+      <div>📌 <strong>H2 2026</strong> — Démarrage Phase 3 Batten-1 "imminent"</div>
+      <div>📌 <strong>3,27€</strong> — Reprise Fibo LT 61,8% = signal technique</div>
+      <div>📌 <strong>3,633€</strong> — Reprise neckline cup-H = objectif 5,85€</div>
+      <div>📌 <strong>2028-2029</strong> — Résultats Phase 3 (données pivot)</div>
+      <div>📌 <strong>~2029-2030</strong> — PRV CLN3 potentiel ~100-150M$</div>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <strong>Sources vérifiées :</strong>
+  Communiqué de presse conjoint THX Pharma/Biocodex/BBDF (9 juin 2026 8h00 CEST) — 5 pages — BDSRA Chicago + Phase 3 imminente + données Phase 1/2 18m · ProRealTime (RSI 51,93257 · MACD -0,01137 · Dual Fib · 10/06/2026 10:14:13) · Boursorama (cours 3,1150€ -1,58% · consensus ~8,80€ · 10/06/2026) · Analyse précédente ALTHX 25/05/2026 (score 7,2/10 · Technique 7,0 · Fondamentaux 7,5 · Catalyseurs 8,0 · Consensus 6,0 · Risques 7,0 · cours 3,620€ · RSI 61,97 · MACD +0,063 · tréso/action 1,54€ · Biocodex 173M€ · cup-and-handle formation)<br><br>
+  <strong>Disclaimer NPC :</strong> Analyse non professionnelle (NPC) à titre strictement informatif. Ne constitue pas un conseil en investissement. Actif spéculatif small cap.<br>
+  <em>Analyse générée le 10/06/2026 à 10h30 · PROMPT MASTER V7 · Forum Boursorama</em>
+</footer>
+
+</div>
+<div id="lvclock" style="position:fixed;bottom:8px;right:12px;background:rgba(192,132,252,.22);color:#fcd34d;font-size:10px;padding:3px 8px;border-radius:4px;font-family:'JetBrains Mono',monospace;z-index:9999">ALTHX 10/06</div>
+<script>(function(){function fmt(n){return String(n).padStart(2,'0');}function tick(){var d=new Date();document.getElementById('lvclock').textContent='ALTHX '+fmt(d.getHours())+'h'+fmt(d.getMinutes());}tick();setInterval(tick,10000);})();</script>
+</body>
+</html>
